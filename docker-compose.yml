@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  api:
+    build: .
+    container_name: pharma-docu-agent
+    ports:
+      - "8000:8000"
+    environment:
+      # Pass the API key directly or load from a local .env file
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+    volumes:
+      # Optional: persist the output charts and databases to your local machine
+      - ./output:/app/output
+      - ./chroma_db:/app/chroma_db

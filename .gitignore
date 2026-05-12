@@ -1,0 +1,17 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# ChromaDB
+chroma_db/
+
+# Output (generated at runtime)
+output/
+data/sample_qc_report.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
